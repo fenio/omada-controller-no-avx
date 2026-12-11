@@ -11,7 +11,7 @@ on:
       omada_version:
         description: 'Omada Controller version to build'
         required: true
-        default: '6.3.0.45'
+        default: '6.3.0.112'
         type: string
 
 env:
@@ -51,8 +51,8 @@ jobs:
         with:
           images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
           tags: |
-            type=raw,value=6.3.0.45-ha1
-            type=raw,value=6.3.0.45
+            type=raw,value=6.3.0.112-ha1
+            type=raw,value=6.3.0.112
             type=raw,value=6.3
             type=raw,value=6
             type=raw,value=latest
@@ -66,7 +66,7 @@ jobs:
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           build-args: |
-            INSTALL_VER=6.3.0.45
+            INSTALL_VER=6.3.0.112
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
