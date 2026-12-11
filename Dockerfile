@@ -27,7 +27,7 @@ COPY --from=mongodb /avx_report.txt /mongodb-avx-report.txt
 ARG ARCH=amd64
 
 # Omada Controller version to install
-ARG INSTALL_VER=6.3.0.45
+ARG INSTALL_VER=6.3.0.112
 
 # Skip MongoDB installation since we copied binaries above
 ARG NO_MONGODB=true
